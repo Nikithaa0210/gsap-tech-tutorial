@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  text-align: center;
+}
+
+.nav {
+  padding: 20px;
+  background: black;
+  color: white;
+}
+
+.hero {
+  padding: 100px;
+}
+
+.title {
+  font-size: 40px;
+}
+
+.btn {
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+}
+
+.card {
+  padding: 30px;
+  background: lightgray;
+}
